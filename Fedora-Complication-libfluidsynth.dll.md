@@ -1,4 +1,6 @@
-Fedora Linux MinGW complication for libfluidsynth-x.dll 
+Fedora Linux MinGW complication for libfluidsynth-x.dll
+
+First, goto [project page](https://github.com/FluidSynth/fluidsynth) and select `git clone` or a stable release to download.
 
 Change `32` / `64` in text building for 32/64 bit arch
 
