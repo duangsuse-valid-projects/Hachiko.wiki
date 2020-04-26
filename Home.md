@@ -28,9 +28,9 @@ python3 lrc_merge.py your_song.srt
 
 ^Get a python environment if missing
 
-`hachi.py` 扒谱工具的运行依赖 FluidSynth (以即时合成音高方便校对)， 目前软件的打包尚不成熟且仅有在 Linux 测试，Windows 用户必须到网上找到 (lib)`fluidsynth.dll` 才可以正常运行本程序。
+`hachi.py` 扒谱工具的运行依赖 FluidSynth (以即时合成音高方便校对)， 目前软件的打包尚不成熟且仅有在 Linux 测试，Windows 用户必须到网上找到 (lib)`fluidsynth.dll` 才可以正常运行本程序。 (更新： [打包下载依赖DLL](https://github.com/duangsuse-valid-projects/Hachiko/releases) )
 
-`hachi.py` depends on FluidSynth (convenient proofreading with real-time pitch synthesizing). At present, the software packaging is not mature and only tested on Linux. Windows users must find (lib)`fluidsynth.dll` on the Internet. Only then can this program run normally.
+`hachi.py` depends on FluidSynth (convenient proofreading with real-time pitch synthesizing). At present, the software packaging is not mature and only tested on Linux. Windows users must find (lib)`fluidsynth.dll` on the Internet. Only then can this program run normally. (UPDATE: required DLLs are now [packaged here](https://github.com/duangsuse-valid-projects/Hachiko/releases))
 
 FluidSynth 对 Windows 可用，但最近的版本没有供 Python 使用的动态链接预编译二进制，请搜索 FluidSynth 并选择 ZDoom Wiki / SourceForge 的版本下载，然后放到 `FluidSynth.py` 同目录里。
 
