@@ -1,0 +1,2 @@
+- https://gh.api.99988866.xyz/
+- https://mirrors.tuna.tsinghua.edu.cn/help/pypi/
